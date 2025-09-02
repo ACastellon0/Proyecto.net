@@ -1,0 +1,15 @@
+@{
+    ViewData["Title"] = "Asignar Rol";
+}
+<h2>Asignar Rol a Usuario</h2>
+<form asp-action="AssignRole" method="post">
+    <div>
+        <label>Email del Usuario</label>
+        <input name="userEmail" />
+    </div>
+    <div>
+        <label>Nombre del Rol</label>
+        <input name="roleName" />
+    </div>
+    <button type="submit">Asignar</button>
+</form>

@@ -1,0 +1,28 @@
+@model TiendaDeRopa.ApplicationUser
+
+@{
+    ViewData["Title"] = "Eliminar Usuario";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Eliminar Usuario</h2>
+
+<!-- Muestra errores generales si los hay -->
+<div asp-validation-summary="All" class="text-danger"></div>
+
+<div class="alert alert-warning">
+    <p>¿Estás seguro que deseas eliminar a <strong>@Model.Email</strong>?</p>
+    <p>Esta acción no se puede deshacer.</p>
+</div>
+
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
+
+@section Scripts {
+    <!-- Habilita validaciones en cliente -->
+    <partial name="_ValidationScriptsPartial" />
+}

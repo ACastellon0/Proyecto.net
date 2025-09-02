@@ -1,0 +1,19 @@
+@model LoginViewModel
+
+<h2>Iniciar Sesión</h2>
+<form asp-action="Login" method="post">
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" />
+        <span asp-validation-for="Email"></span>
+    </div>
+    <div>
+        <label>Contraseña</label>
+        <input asp-for="Password" type="password" />
+        <span asp-validation-for="Password"></span>
+    </div>
+    <div>
+        <input asp-for="RememberMe" type="checkbox" /> Recordarme
+    </div>
+    <button type="submit">Entrar</button>
+</form>
