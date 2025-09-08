@@ -2,7 +2,7 @@
   "Files": [
     {
       "Id": "C:\\ejemplos\\tiendaderopa\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\tiendaderopa.bundle.scp.css",
-      "PackagePath": "staticwebassets\\tiendaderopa.q9zydvqqct.bundle.scp.css"
+      "PackagePath": "staticwebassets\\tiendaderopa.bundle.scp.css"
     },
     {
       "Id": "C:\\ejemplos\\tiendaderopa\\wwwroot\\css\\site.css",
@@ -255,10 +255,6 @@
     {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.tiendaderopa.props",
       "PackagePath": "buildTransitive\\tiendaderopa.props"
-    },
-    {
-      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.tiendaderopa.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
-      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
     },
     {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.tiendaderopa.Microsoft.AspNetCore.StaticWebAssets.props",
