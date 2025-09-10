@@ -46,3 +46,9 @@ button.accept-policy[b-8c3ijpxzn1] {
   white-space: nowrap;
   line-height: 60px;
 }
+
+.badge[b-8c3ijpxzn1] {
+  margin-left: 8px;
+  font-size: 0.85rem;
+  padding: 0.4em 0.6em;
+}

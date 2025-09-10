@@ -28,6 +28,11 @@
                     <td>
                         <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@user.Id">Editar</a>
                         <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@user.Id">Eliminar</a>
+                    @if (User.IsInRole("Admin"))
+    {
+        <a class="btn btn-sm btn-info" asp-action="AsignarRol" asp-route-id="@user.Id">Asignar rol</a>
+    }
+
                     </td>
                 </tr>
             }

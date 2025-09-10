@@ -1,0 +1,21 @@
+@model TiendaDeRopa.Models.AsignarRolViewModel
+
+@{
+    ViewData["Title"] = "Asignar Rol";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Asignar rol a @Model.Email</h2>
+
+<form asp-action="AsignarRol" method="post">
+    <input type="hidden" asp-for="UserId" />
+
+    <div class="form-group">
+        <label for="RolSeleccionado">Selecciona un rol:</label>
+        <select asp-for="RolSeleccionado" asp-items="@(new SelectList(Model.RolesDisponibles))" class="form-control">
+            <option value="">-- Selecciona un rol --</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-2">Asignar</button>
+</form>

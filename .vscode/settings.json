@@ -74,6 +74,22 @@
             "database": "tiendaderopa",
             "username": "root",
             "password": ""
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MariaDB",
+            "name": "coneccion de prueba",
+            "group": "prueba",
+            "database": "tiendaderopa",
+            "username": "root",
+            "password": ""
         }
     ]
 }
